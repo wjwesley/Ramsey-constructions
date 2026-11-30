@@ -10,4 +10,4 @@ Files with the .g6 file extension are graphs written in the graph6 format (see h
 * $J_n = K_n -e$ is the graph obtained by removing one edge from $K_n$. 
 * $B_n = K_2 + \overline{K_n}$ is the book graph, which consists of $n$ triangles sharing a common edge. 
 
-Last updated Oct. 26, 2026
+Last updated Nov. 27, 2026
